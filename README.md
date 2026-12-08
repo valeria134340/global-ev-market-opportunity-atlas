@@ -8,6 +8,8 @@
 
 **项目内容** · Python 数据整理与校验 · SQLite 同比分析 · Power BI 交互看板（四张图和年份筛选器）
 
+**研究专题** · [六国纯电与插混销量结构、英格兰地方公共充电](extensions/README.md) · [English summary](extensions/README.md#english-summary)
+
 ## English
 
 

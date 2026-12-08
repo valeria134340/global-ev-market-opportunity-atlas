@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电动汽车市场研究｜车型结构与公共充电</title>
+<style>
+  :root { color-scheme: light; --ink:#303445; --paper:#faf9fc; --muted:#51586c; --rule:#e6e1ed; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif; }
+  main { width:min(100% - 2rem, 960px); margin:clamp(2rem,7vw,5rem) auto; }
+  header { border-top:6px solid #b9a7e6; padding-top:1rem; margin-bottom:2rem; }
+  h1 { font-size:clamp(1.8rem,5vw,3.2rem); line-height:1.24; margin:.2em 0; }
+  h2 { font-size:clamp(1.3rem,3vw,1.8rem); line-height:1.35; margin:0 0 .35rem; }
+  h3 { margin-bottom:.35rem; }
+  p { max-width:76ch; }
+  .scope { color:var(--muted); margin:.2rem 0 1.1rem; }
+  a { color:#4d397a; text-underline-offset:3px; }
+  :focus-visible { outline:2px solid #4d397a; outline-offset:3px; }
+  section { background:white; border:1px solid var(--rule); border-radius:18px; padding:clamp(1rem,4vw,2.4rem); margin:1.2rem 0; }
+  nav { display:flex; flex-wrap:wrap; gap:.65rem 1.2rem; }
+  figure { margin:1.2rem 0; border:1px solid var(--rule); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:auto; }
+  figcaption { padding:.6rem .85rem; background:var(--paper); }
+  .findings { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.7rem; margin:1rem 0; }
+  .findings div { padding:.85rem; border:1px solid var(--rule); border-top:4px solid #b9a7e6; border-radius:10px; }
+  .findings div:nth-child(2) { border-top-color:#72d9c6; }
+  .findings div:nth-child(3) { border-top-color:#a9d6f5; }
+  dt { color:var(--muted); }
+  dd { margin:0; font-weight:700; font-size:1.5rem; font-variant-numeric:tabular-nums; }
+  aside { padding:.8rem 1rem; border-left:4px solid #d8b5c3; background:var(--paper); margin:1rem 0; }
+  pre { padding:.75rem; background:var(--paper); white-space:pre-wrap; overflow-wrap:anywhere; }
+  li { margin:.35rem 0; }
+  @media (max-width:480px) { .findings { grid-template-columns:1fr; } }
+</style>
+<main>
+<header>
+  <p class="scope" lang="en">Global EV Market Opportunity Atlas</p>
+  <h1>电动汽车市场研究</h1>
+  <p>六国销量结构与英格兰地方公共充电</p>
+  <nav aria-label="专题目录"><a href="#powertrain">六国销量结构</a><a href="#charging">英格兰公共充电</a><a href="#method">来源与复现</a><a href="#english" lang="en">English summary</a></nav>
+</header>
+<section id="powertrain">
+  <h2>六国销量结构变化</h2>
+  <p class="scope">IEA 历史数据 · 2020–2024 年 · 电动乘用车</p>
+  <p><strong>中国 2024 年约七成增量来自插混。</strong> 相较 2023 年，销量约增加 320 万辆，其中插混贡献 220 万辆、纯电贡献 100 万辆。把时间拉回 2020 年，纯电贡献约 548 万辆、插混约 468 万辆。两种时间跨度给出了不同的增长图景。</p>
+  <p><strong>德国与英国的变化方向不同。</strong> 德国纯电减少约 14 万辆，插混增加约 1 万辆，合计减少约 13 万辆。英国纯电和插混均增长，纯电约占净增量的七成。做车型组合与市场比较时，可把两类车型的增量分别列出。</p>
+  <figure><a href="ev-powertrain-growth.png"><img width="1600" height="864" src="ev-powertrain-growth.png" alt="2023 至 2024 年，德国纯电销量下降而插混小幅增长。中国的两类车型销量均增加，插混增量更大。"></a><figcaption>图 1　2024 年纯电和插混销量的同比变化。中国单独标注，以便读清其余五国的变化。<a href="vehicle_mix.csv">结果 CSV</a></figcaption></figure>
+  <p class="scope">以 IEA 公布的已取整销量相减。贡献量反映销量构成的变化，政策、定价与供给的作用需要另行验证。</p>
+</section>
+<section id="charging">
+  <h2>英格兰地方公共充电</h2>
+  <p class="scope">英格兰 · 2026 年 7 月 1 日充电设施与 6 月 30 日登记车辆</p>
+  <dl class="findings">
+    <div><dt>已匹配地方行政区</dt><dd>294 / 296</dd></div>
+    <div><dt>地方比率中位数</dt><dd>41.6</dd></div>
+    <div><dt>合计比率</dt><dd>37.9</dd></div>
+  </dl>
+  <p>将地区按充电比率排序，位于中间一半的地区每千辆在册插电乘用车有约 <strong>30–60 台公共充电设备</strong>。合计比率按这 294 个地区的设备总数除以车辆总数计算。中位数给每个地区同等权重。</p>
+  <figure><a href="england-charging-distribution.png"><img width="1600" height="864" src="england-charging-distribution.png" alt="294 个英格兰地方行政区的充电比率累计分布，地方中位数为 41.6，合计比率为 37.9。"></a><figcaption>图 2　横轴为每千辆车的公共充电设备数，纵轴为比率不高于该值的地区占比。<a href="england_charging.csv">结果 CSV</a></figcaption></figure>
+  <aside><strong>登记口径会改变判断。</strong> 温莎和梅登黑德有 238 台公共充电设备和约 26.1 万辆在册插电乘用车，其中约 98% 登记为企业车辆。把分母改为个人名下车辆，同一分子下的比率从 <strong>0.9</strong> 变为 <strong>40.2</strong>。这项测试说明指标对分母敏感。个人名下车辆也只是实际用车需求的一个近似。</aside>
+  <p>做选址筛查时，可先用这个指标找出值得核查的地区，再用实际充电使用量、设备功率、家庭充电条件和跨区流量验证需求。</p>
+</section>
+<section id="method">
+  <h2>数据来源与复现</h2>
+  <ul>
+    <li><strong>六国销量</strong>采用 IEA 2025 版的六国历史截取，按纯电与插混分别求差，再核对合计销量的变化。<a href="../DATA_SOURCES.md">项目数据说明</a> · <a href="https://www.iea.org/data-and-statistics/data-product/global-ev-outlook-2025">IEA 数据产品</a></li>
+    <li><strong>英格兰充电</strong>按地方行政区代码合并两张表。两表各有 296 个地区，匹配 294 个。Barnsley 和 Sheffield 在两个数据源中采用了不同的边界编码，排除在地区比较与合计之外。检查代码唯一性、分母及个人与企业登记数量，并用 SQLite 和 pandas 交叉核对。<a href="england_charging.sql">SQLite 查询</a> · <a href="https://www.ons.gov.uk/explore-local-statistics/areas/E08000038-barnsley">ONS Barnsley 边界说明</a> · <a href="https://www.ons.gov.uk/explore-local-statistics/areas/E08000039-sheffield">ONS Sheffield 边界说明</a> · <a href="https://www.gov.uk/government/publications/vehicles-statistics-information/vehicle-licensing-statistics-notes-and-definitions">官方车辆登记口径</a></li>
+  </ul>
+  <p>在项目根目录使用现有 Python 环境。下载 <a href="https://assets.publishing.service.gov.uk/media/6aff279ad367b3459e424029/evci0102_2026-10_EV_chargers_by_local_authority_UK.ods">EVCI0102 ODS</a> 与 <a href="https://assets.publishing.service.gov.uk/media/6aad561b086ce7c57b818707/veh0142.ods">VEH0142 ODS</a>，运行以下命令重新生成两份 CSV 和两张图。<a href="build_addenda.py">Python 脚本</a></p>
+  <pre><code>python extensions/build_addenda.py --charging "路径/evci0102.ods" --vehicles "路径/veh0142.ods"</code></pre>
+  <p class="scope" lang="en">Data attribution — IEA (2025), Global EV Outlook 2025, EV data by country, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Selected, reshaped and analysed by valeria134340. This is a work derived by valeria134340 from IEA material and valeria134340 is solely liable and responsible for this derived work. The derived work is not endorsed by the IEA or its Member countries in any manner.</p>
+  <p class="scope" lang="en">Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. England source tables from the Department for Transport, using Zapmap charging and DVLA licensing data. Selected, joined and analysed by valeria134340. <a href="https://www.gov.uk/government/statistical-data-sets/electric-vehicle-charging-infrastructure-statistics-data-tables-evci">DfT charging statistics</a> · <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables">DfT licensing statistics</a></p>
+</section>
+<section id="english" lang="en">
+  <h2>Research summary</h2>
+  <p>Plug-in hybrids accounted for about 69% of China's 2024 increase in electric passenger car sales. Battery electric cars made the larger absolute contribution over 2020–2024. In Germany, an increase in plug-in hybrid sales only partly offset a decline in battery electric sales in 2024.</p>
+  <p>Among 294 matched English local authorities, the middle half had about 30 to 60 public chargers per 1,000 licensed plug-in passenger cars in the July 2026 snapshot. The median authority had 41.6 and the combined rate was 37.9. We excluded Barnsley and Sheffield because the source tables used different boundary codes.</p>
+  <p>In Windsor and Maidenhead, the ratio rose from 0.9 to 40.2 when the denominator was limited to privately kept cars. The sensitivity illustrates how company registrations can affect comparisons. Utilisation, charger power and where drivers actually travel matter for site selection.</p>
+</section>
+</main>
+</html>
