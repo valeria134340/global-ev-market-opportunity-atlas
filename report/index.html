@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global EV Market Opportunity Atlas</title>
+<style>
+:root { color-scheme: light; --paper:#FAF9FC; --rule:#E3DFEC; --link:#51436F; --panel:#FFFFFF; --text:#303445; --muted:#565D70; --mint:#72D9C6;
+--purple:#B9A7E6; --blue:#A9D6F5; --pink:#D8B5C3; --yellow:#FFE39B; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--text); font:17px/1.65 system-ui,sans-serif }
+main { max-width:1120px; padding:clamp(22px,4vw,44px) clamp(16px,5vw,56px); margin:auto }
+header { border-top:5px solid var(--purple); padding:22px 0 12px }
+.scope { display:inline-block; color:var(--text); background:var(--purple); border-radius:6px; padding:3px 10px; font-size:.79rem; font-weight:700; letter-spacing:.025em; margin:0 }
+h1 { font-size:clamp(2rem,6vw,3.9rem); line-height:1.08; margin:.2em 0 .4em; max-width:820px }
+h2 { font-size:1.55rem; margin:1.6em 0 .4em }
+h3 { font-size:1.13rem; margin:1.4em 0 .25em }
+p { max-width:76ch; margin:.25em 0 1em }
+a { color:var(--link); text-underline-offset:3px } a:focus-visible { outline:2px solid var(--link); outline-offset:3px } .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px }
+figure { margin:0; padding:8px; border:1px solid var(--rule); background:var(--panel); border-radius:12px; box-shadow:0 3px 12px #3034450a }
+figure a { display:block; border-radius:6px } img { width:100%; height:auto; display:block } figcaption { color:var(--muted); padding:4px 8px }
+.table { overflow:auto } table { border-collapse:collapse; font-variant-numeric:tabular-nums }
+caption { text-align:left; color:var(--text); font-weight:650; padding-bottom:.4em }
+th,td { padding:.5em .8em; border-bottom:1px solid var(--rule); text-align:left } td { text-align:right }
+@media(max-width:720px) { .gallery { grid-template-columns:1fr; gap:12px } figure { padding:4px } figcaption { font-size:.9rem } th,td { padding:.45em .4em; font-size:.82rem } }
+</style></head><body><main>
+<header><p class="scope">Open data • Historical observations • 2020–2024</p>
+<h1>Global EV Market Opportunity Atlas</h1>
+<p>How quickly did electric cars gain share, and did public charging keep pace with the fleet?
+A comparison of China, France, Germany, Norway, the United Kingdom and the United States.</p></header>
+<section><h2>What the data show</h2>
+<p><strong>Market scale, adoption and growth tell different stories.</strong> In 2024,
+China led this sample in EV sales (11.3 million), while
+Norway led in share of new-car sales (92%).
+China recorded the strongest annual EV sales growth (+39.5%).</p>
+<p><strong>Charging density measures points relative to the fleet.</strong>
+China led the sample in 2024 with 102.9 public points
+per 1,000 electric cars. That measure helps screen markets for closer study of charging access.</p>
+</section>
+<section><h2>Market charts</h2><div class="gallery"><figure><a href="sales-share.png" aria-label="Open full-size chart: Electric car adoption"><img src="sales-share.png" alt="EV share of new passenger-car sales, 2020–2024"></a><figcaption>Electric car adoption</figcaption></figure><figure><a href="sales-growth.png" aria-label="Open full-size chart: How fast did electric car sales change?"><img src="sales-growth.png" alt="Year-on-year sales growth in 2024"></a><figcaption>How fast did electric car sales change?</figcaption></figure><figure><a href="charging-density.png" aria-label="Open full-size chart: Public charging density by market"><img src="charging-density.png" alt="Public charging points per 1,000 electric passenger cars, 2020–2024"></a><figcaption>Public charging density by market</figcaption></figure><figure><a href="charging-growth.png" aria-label="Open full-size chart: Did public charging keep pace with the fleet?"><img src="charging-growth.png" alt="2024 year-on-year growth in public charging points and electric car stock"></a><figcaption>Did public charging keep pace with the fleet?</figcaption></figure></div></section>
+<section><h2>France and the United States, year by year</h2>
+<p>France went from 78.0 to 86.9 public points per 1,000 cars. The United States went from 56.3 to 30.6 public points per 1,000 cars. The annual table shows when point growth ran ahead of fleet growth and how much density changed.
+Each year's growth compares with the preceding year.</p>
+<div class="table"><table><caption>SQL output, annual changes from 2021 to 2024</caption>
+<thead><tr><th scope="col">Market and year</th><th scope="col">Points per 1,000 cars</th>
+<th scope="col">Points growth</th><th scope="col">Fleet growth</th>
+<th scope="col">Change in density</th></tr></thead><tbody><tr><th scope='row'>France 2021</th><td>74.2</td><td>+60.1%</td><td>+68.2%</td><td>-3.8</td></tr><tr><th scope='row'>France 2022</th><td>86.7</td><td>+65.8%</td><td>+41.9%</td><td>+12.5</td></tr><tr><th scope='row'>France 2023</th><td>75.8</td><td>+30.8%</td><td>+49.5%</td><td>-10.9</td></tr><tr><th scope='row'>France 2024</th><td>86.9</td><td>+27.7%</td><td>+11.5%</td><td>+11.1</td></tr><tr><th scope='row'>United States 2021</th><td>50.9</td><td>+15.3%</td><td>+27.6%</td><td>-5.4</td></tr><tr><th scope='row'>United States 2022</th><td>42.9</td><td>+14.2%</td><td>+35.6%</td><td>-8.0</td></tr><tr><th scope='row'>United States 2023</th><td>33.3</td><td>+24.0%</td><td>+59.5%</td><td>-9.5</td></tr><tr><th scope='row'>United States 2024</th><td>30.6</td><td>+20.6%</td><td>+31.2%</td><td>-2.7</td></tr></tbody></table></div>
+<p><a href="../sql/france_us_drilldown.sql">Read the SQL</a></p></section>
+<section><h2>Data and validation</h2>
+<p>A row represents one market and year. The extract contains 30 rows,
+covering 6 markets. The input checks found 0 invalid
+growth or density denominators and 0 invalid sales shares.
+SQLite and pandas agree on the market summaries and the France–US comparison.</p>
+<p>Sales and stock counts add the BEV and PHEV categories from the same historical workbook.
+Sales share comes directly from the IEA. Public points combine the workbook's slow and fast series.
+Charging density divides those points by electric passenger-car stock and multiplies by 1,000.
+The source rounds values, so sums and derived ratios are approximate.</p>
+<p>National density measures charging positions relative to cars. Comparing local access would
+require charger locations, power, reliability, utilisation and home charging data.
+The descriptive comparisons cannot identify what caused changes in adoption.</p>
+<p><a href="../DATA_SOURCES.md">See workbook revision, data definitions and validation steps</a></p>
+<p>Data source: <a href="https://www.iea.org/data-and-statistics/data-product/global-ev-outlook-2025">IEA (2025), Global EV Outlook 2025, EV data by country</a>,
+licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+Extracted, reshaped and analysed by valeria134340. This is a work derived by valeria134340 from IEA material and valeria134340 is solely liable and responsible for this derived work. The derived work is not endorsed by the IEA or its Member countries in any manner.</p>
+</section></main></body></html>
