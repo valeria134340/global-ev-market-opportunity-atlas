@@ -10,11 +10,16 @@ How quickly did electric cars gain market share, and did public charging expand 
 - **Public charging expanded while density fell in five markets.** France was the exception. From 2020 to 2024, public points per 1,000 electric cars rose from 78.0 to 86.9 in France and fell from 56.3 to 30.6 in the United States.
 - **The annual path matters.** France's density fell sharply in 2023, then recovered in 2024 as points grew 27.7% and the fleet grew 11.5%. In the US, fleet growth outpaced point growth every year from 2021 to 2024. See the [annual SQL case](SQL_CASE.md).
 
-![Six-market electric car sales share, 2020–2024](report/sales-share.png)
+## Four market charts
 
-![Public charging density across six EV markets, 2020–2024](report/charging-density.png)
+Select a chart to open it at full size.
 
-[Sales growth chart](report/sales-growth.png) · [Charging vs. fleet growth chart](report/charging-growth.png) · [Full report source](report/index.html). To view the styled report without a web host, clone or download this folder and open `report/index.html` in a browser.
+| EV adoption | Public charging |
+| --- | --- |
+| [![Six-market electric car sales share, 2020–2024](report/sales-share.png)](report/sales-share.png) | [![Public charging density across six EV markets, 2020–2024](report/charging-density.png)](report/charging-density.png) |
+| [![Electric car sales growth in 2024](report/sales-growth.png)](report/sales-growth.png) | [![Public charging growth versus electric car fleet growth in 2024](report/charging-growth.png)](report/charging-growth.png) |
+
+[Full report source](report/index.html). To view the styled report without a web host, clone or download this folder and open `report/index.html` in a browser.
 
 ## Power BI dashboard
 
