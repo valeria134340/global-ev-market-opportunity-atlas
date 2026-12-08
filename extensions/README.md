@@ -18,7 +18,11 @@
 
 图 2　纵轴显示充电比率不高于横轴数值的地区占比。合计比率为设备总数除以车辆总数后乘以 1,000。[下载结果 CSV](england_charging.csv)
 
-**登记口径会改变判断。** 温莎和梅登黑德约 98% 的在册插电乘用车为企业登记。按全部登记车辆计算，每千辆车有 **0.9 台**公共充电设备。只按个人登记车辆计算，比率为 **40.2 台**。做选址初筛时，可用这一指标识别值得核查的地区，再结合真实充电用量、设备功率及跨区流量评估需求。
+**登记地与用车地可能不同。** 表里的车按登记地址归入地区。例如，租赁公司可以把车辆统一登记在总部，客户却可能在其他城市用车。温莎和梅登黑德的约 26 万辆在册插电乘用车中，约 98% 登记在企业名下。同样是 **238 台**公共充电设备，按全部在册车算是每千辆 **0.9 台**，按约 5,900 辆个人登记车算是 **40.2 台**。[英国交通部登记说明](https://www.gov.uk/government/publications/vehicles-statistics-information/vehicle-licensing-statistics-notes-and-definitions)
+
+**再看一年前。** 从 2025 年第二季度末到 2026 年第二季度末，当地企业名下的在册插电乘用车由 **112,058** 辆增至 **254,953** 辆，个人名下由 **4,611** 辆增至 **5,916** 辆。约 **99%** 的在册净增量来自企业登记。这个变化发生在登记数据里，车辆实际使用地点仍待验证。[DfT 季度登记表 VEH0142](https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables)
+
+**还能查到什么？** 公开车辆表可以按季度、登记类别和更小的统计区追踪车辆集中登记的程度。英国政府的选址研究指出，DVLA 车辆登记库没有企业车队实际用车地点。个人登记口径可以检验比率对分母有多敏感。要估算实际公共充电需求，还需要设备利用率、功率、跨区车流和家充条件等证据。[DfT 小区域登记数据](https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files) · [英国政府充电选址研究](https://www.gov.uk/government/publications/charging-ahead-using-location-data-to-boost-local-ev-chargepoint-rollout/charging-ahead-using-location-data-to-boost-local-ev-chargepoint-rollout)
 
 ## 数据与复现
 
@@ -34,7 +38,7 @@ python extensions/build_addenda.py --charging path/to/evci0102.ods --vehicles pa
 
 Plug-in hybrids accounted for about 69% of China’s electric passenger car sales increase in 2024. Battery electric cars contributed more to growth over 2020–2024. In Germany, gains in plug-in hybrid sales only partly offset falling battery electric sales in 2024.
 
-Among 294 matched English local authorities, the middle half had about 30 to 60 public chargers per 1,000 licensed plug-in cars. In Windsor and Maidenhead, changing the denominator from all licensed plug-in cars to privately kept plug-in cars raised the ratio from 0.9 to 40.2. Local utilisation, charger power and travel patterns matter for site selection.
+Among 294 matched English local authorities, the middle half had about 30 to 60 public chargers per 1,000 licensed plug-in cars. In Windsor and Maidenhead, the same 238 chargers gave a rate of 0.9 using all licensed plug-in cars and 40.2 using privately kept plug-in cars alone. The statistics assign vehicles to the registered keeper’s address, which can be a company's headquarters. The example shows how the denominator affects the ratio. Charger use and travel patterns are separate inputs for site selection.
 
 **Attribution** — IEA (2025), *Global EV Outlook 2025*, EV data by country, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected, reshaped and analysed by valeria134340. This is a work derived by valeria134340 from IEA material and valeria134340 is solely liable and responsible for this derived work. The derived work is not endorsed by the IEA or its Member countries in any manner.
 

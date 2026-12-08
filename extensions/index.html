@@ -57,8 +57,9 @@
   </dl>
   <p>将地区按充电比率排序，位于中间一半的地区每千辆在册插电乘用车有约 <strong>30–60 台公共充电设备</strong>。合计比率按这 294 个地区的设备总数除以车辆总数计算。中位数给每个地区同等权重。</p>
   <figure><a href="england-charging-distribution.png"><img width="1600" height="864" src="england-charging-distribution.png" alt="294 个英格兰地方行政区的充电比率累计分布，地方中位数为 41.6，合计比率为 37.9。"></a><figcaption>图 2　横轴为每千辆车的公共充电设备数，纵轴为比率不高于该值的地区占比。<a href="england_charging.csv">结果 CSV</a></figcaption></figure>
-  <aside><strong>登记口径会改变判断。</strong> 温莎和梅登黑德有 238 台公共充电设备和约 26.1 万辆在册插电乘用车，其中约 98% 登记为企业车辆。把分母改为个人名下车辆，同一分子下的比率从 <strong>0.9</strong> 变为 <strong>40.2</strong>。这项测试说明指标对分母敏感。个人名下车辆也只是实际用车需求的一个近似。</aside>
-  <p>做选址筛查时，可先用这个指标找出值得核查的地区，再用实际充电使用量、设备功率、家庭充电条件和跨区流量验证需求。</p>
+  <aside><strong>车登记在哪，和车平时在哪开，是两回事。</strong> 车辆按登记地址归入地区。租赁公司可以在总部统一登记，客户则可能在其他城市用车。温莎和梅登黑德约有 26 万辆在册插电乘用车，其中约 98% 登记在企业名下。同样是 238 台公共充电设备，按全部在册车辆计算，每千辆车有 <strong>0.9 台</strong>。按约 5,900 辆个人登记车计算，比率为 <strong>40.2 台</strong>。<a href="https://www.gov.uk/government/publications/vehicles-statistics-information/vehicle-licensing-statistics-notes-and-definitions">英国交通部登记说明</a></aside>
+  <p>从 2025 年第二季度末到 2026 年第二季度末，当地企业名下的在册插电乘用车由 <strong>112,058</strong> 辆增至 <strong>254,953</strong> 辆，个人名下由 <strong>4,611</strong> 辆增至 <strong>5,916</strong> 辆。约 99% 的在册净增量来自企业登记。<a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables">DfT 季度登记表 VEH0142</a></p>
+  <p>公开登记数据还能按季度和更小的统计区追踪企业名下车辆。英国政府指出，DVLA 登记库没有企业车队实际用车地点。两种比率可以用来判断分母对结果的影响。评估需求还得看实际充电使用量、设备功率、家充条件和跨区流量。<a href="https://www.gov.uk/government/publications/charging-ahead-using-location-data-to-boost-local-ev-chargepoint-rollout/charging-ahead-using-location-data-to-boost-local-ev-chargepoint-rollout">英国政府充电选址研究</a></p>
 </section>
 <section id="method">
   <h2>数据来源与复现</h2>
