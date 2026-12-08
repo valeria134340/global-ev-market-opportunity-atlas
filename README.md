@@ -1,4 +1,4 @@
-# 全球新能源汽车市场分析 | Global EV Market Opportunity Atlas
+# 六国电动乘用车市场与公共充电 | Global EV Market Opportunity Atlas
 
 [中文研究报告](REPORT.zh-CN.md) · [English](#english) · [Power BI 下载](power-bi/EV_Market_Dashboard_Open.pbix)
 
