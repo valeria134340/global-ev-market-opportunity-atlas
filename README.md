@@ -1,4 +1,15 @@
-# Global EV Market Opportunity Atlas
+# 全球新能源汽车市场分析 | Global EV Market Opportunity Atlas
+
+[中文研究报告](REPORT.zh-CN.md) · [English](#english) · [Power BI 下载](power-bi/EV_Market_Dashboard_Open.pbix)
+
+**六国对比 · 2020–2024 年 · IEA 开放历史数据**
+
+项目分析电动车普及速度与公共充电建设是否同步。2024 年中国的电动乘用车销量约 1,130 万辆，挪威的销量渗透率为 92%。六个市场的公共充电点位都增加了，但只有法国的每千辆车点位数上升。[中文报告](REPORT.zh-CN.md)含图表、法美逐年对比和指标解释，直接在浏览器里阅读。
+
+**项目内容** · Python 数据整理与校验 · SQLite 同比分析 · Power BI 交互看板（四张图和年份筛选器）
+
+## English
+
 
 **Portfolio case study · Six markets · 2020–2024 · Real open data**
 
