@@ -16,6 +16,16 @@ How quickly did electric cars gain market share, and did public charging expand 
 
 [Sales growth chart](report/sales-growth.png) · [Charging vs. fleet growth chart](report/charging-growth.png) · [Full report source](report/index.html). To view the styled report without a web host, clone or download this folder and open `report/index.html` in a browser.
 
+## Power BI dashboard
+
+[Download the Power BI report](power-bi/EV_Market_Dashboard_Open.pbix) and open it in Power BI Desktop.
+The dashboard includes four visuals and a year slicer for the 2020–2024 open-data comparison.
+
+To refresh on another computer, download the [Power BI-compatible CSV](power-bi/ev_market_analysis_ready_open.csv)
+and repoint the existing Power Query source to where you saved it before applying changes.
+The compatibility CSV uses the same IEA 2025 extract and retains the report's field names.
+The ultra-fast column is blank because this extract has no separate ultra-fast series.
+
 ## How the evidence was built
 
 The project filters historical observations from IEA's *Global EV Outlook 2025*, selects six markets, standardises the US label, and reshapes eight series into [one row per market-year](data/iea_2025_six_markets.csv). Python checks coverage, duplicates, finite values, share ranges and nonzero denominators. SQLite and pandas independently reproduce the six market summaries and all ten rows of the France–US comparison. See the [source and measurement notes](DATA_SOURCES.md), the [quality-check query](sql/quality_checks.sql) and the [market and period comparison](sql/market_comparison.sql).
