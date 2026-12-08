@@ -1,0 +1,17 @@
+country,evaluation,year,actual_sales,carry_forward_estimate,recent_trend_estimate,carry_forward_error,recent_trend_error
+China,historical_holdout,2023,8100000.0,5900000.0,8280000.0,-2200000.0,180000.0
+France,historical_holdout,2023,470000.0,340000.0,417500.0,-130000.0,-52500.0
+Germany,historical_holdout,2023,700000.0,830000.0,1050000.0,130000.0,350000.0
+Norway,historical_holdout,2023,110000.0,156000.0,181000.0,46000.0,71000.0
+United Kingdom,historical_holdout,2023,450000.0,370000.0,466000.0,-80000.0,16000.0
+United States,historical_holdout,2023,1390000.0,990000.0,1338000.0,-400000.0,-52000.0
+China,historical_holdout,2024,11300000.0,8100000.0,10525000.0,-3200000.0,-775000.0
+France,historical_holdout,2024,450000.0,470000.0,550000.0,20000.0,100000.0
+Germany,historical_holdout,2024,570000.0,700000.0,705000.0,130000.0,135000.0
+Norway,historical_holdout,2024,113500.0,110000.0,91000.0,-3500.0,-22500.0
+United Kingdom,historical_holdout,2024,550000.0,450000.0,520000.0,-100000.0,-30000.0
+United States,historical_holdout,2024,1520000.0,1390000.0,1770000.0,-130000.0,250000.0
+China,public_chart_check,2025,13200000.0,11300000.0,14000000.0,-1900000.0,800000.0
+United States,public_chart_check,2025,1500000.0,1520000.0,1785000.0,20000.0,285000.0
+China,chart_inputs_sensitivity,2025,13200000.0,11200000.0,13800000.0,-2000000.0,600000.0
+United States,chart_inputs_sensitivity,2025,1500000.0,1500000.0,1750000.0,0.0,250000.0

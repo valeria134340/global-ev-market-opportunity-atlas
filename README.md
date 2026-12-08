@@ -8,7 +8,7 @@
 
 **项目内容** · Python 数据整理与校验 · SQLite 同比分析 · Power BI 交互看板（四张图和年份筛选器）
 
-**研究专题** · [六国市场发展条件评估](REPORT.zh-CN.md#六国市场发展条件评估) · [六国纯电与插混销量结构、英格兰地方公共充电](extensions/README.md) · [English summary](extensions/README.md#english-summary)
+**研究专题** · [六国市场发展条件评估](REPORT.zh-CN.md#六国市场发展条件评估) · [销量趋势回测](REPORT.zh-CN.md#销量趋势的一年期回测) · [六国纯电与插混销量结构、英格兰地方公共充电](extensions/README.md) · [English summary](extensions/README.md#english-summary)
 
 ## English
 
@@ -24,6 +24,8 @@ How quickly did electric cars gain market share, and did public charging expand 
 - **The annual path matters.** France's density fell sharply in 2023, then recovered in 2024 as points grew 27.7% and the fleet grew 11.5%. In the US, fleet growth outpaced point growth every year from 2021 to 2024. See the [annual SQL case](SQL_CASE.md).
 
 **Market readiness.** China ranks first in both scenarios. The United Kingdom ranks second with an emphasis on sales growth, while France ranks second when public charging density receives the most weight. [Methods and comparison](REPORT.zh-CN.md#六国市场发展条件评估) · [Ranking chart](report/market-readiness.png) · [Results CSV](report/market-readiness.csv)
+
+**One-year sales backtest.** In 2024, the recent-trend rule reduced the six-market average absolute error, but beat the carry-forward baseline in only two markets. For 2025, it was closer to published sales in China, while carry-forward was closer in the United States. [Report](REPORT.zh-CN.md#销量趋势的一年期回测) · [Results CSV](report/sales-backtest.csv)
 
 ## Four market charts
 
